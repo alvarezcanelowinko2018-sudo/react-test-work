@@ -71,6 +71,3 @@ export default defineConfig([
   },
 ])
 ```
-Создайте файл '.env' в корне проекта
-Вставьте ваш ключ от TMDB API в переменную 'VITE_TMDB_API_KEY'
-Запустите проект: 'npm run dev'
